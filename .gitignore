@@ -1,0 +1,44 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# AI models and cache
+models/
+.cache/
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.onnx
+
+# Personal voice and generated audio
+samples/
+outputs/
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+*.log
+
+# IDE and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
